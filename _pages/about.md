@@ -29,7 +29,7 @@ redirect_from:
 
 教学方面，主讲本科生核心课程《空气动力学基础》，担任工信部“十四五”规划教材《仿生扑翼微型飞行器概论》副主编，获北京航空航天大学教学成果特等奖（2024，排名 2/6）；指导本科生获“挑战杯”全国特等奖等科创奖项 20余 项。
 
-代表性成果发表于 *AIAA Journal*、*Chinese Journal of Aeronautics*、*Journal of Fluid Mechanics*、*Physics of Fluids*、*Physical Review E、Bioinspiration & Biomimetics* 等期刊，Google Scholar 引用 **<span id='total_cit'>1169+</span>** 次（<a href='https://scholar.google.com/citations?user=c0veCRgAAAAJ'>Google Scholar</a> <a href='https://scholar.google.com/citations?user=c0veCRgAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>）。
+代表性成果发表于 *AIAA Journal*、*Chinese Journal of Aeronautics*、*Journal of Fluid Mechanics*、*Physics of Fluids*、*Physical Review E、Bioinspiration & Biomimetics* 等期刊，Google Scholar 引用 **<span id='total_cit'>1169+</span>** 次。
 
 # 🔥 新闻动态
 - *2026.09*: &nbsp;🎉 指导学生获第十一届“创客中国”智能仿生机器人中小企业创新创业大赛一等奖。
@@ -39,7 +39,7 @@ redirect_from:
 - *2025.11*: &nbsp;受邀在中国微米纳米技术学会第二十七届学术年会暨第十六届国际会议作邀请报告。
 - *2025.09*: &nbsp;成果“面向交通应急监控的空基信息采集关键技术及应用”获应急管理部应急管理科技创新奖二等奖（排名 3/15）。
 - *2025.02*: &nbsp;研制的仿蜂鸟扑翼微型飞行器（BH-Fly）受邀出镜北京电视台 2025 年春节联欢晚会。
-- *2024.12*: &nbsp;担任副主编（排名 2/6）的工信部“十四五”规划教材《仿生扑翼微型飞行器概论》正式出版（北京航空航天大学出版社）。
+- *2024.12*: &nbsp;担任副主编（排名 2/3）的工信部“十四五”规划教材《仿生扑翼微型飞行器概论》正式出版（北京航空航天大学出版社）。
 - *2024.11*: &nbsp;指导学生获中关村仿生机器人大赛创新优胜奖（该赛道最高奖），仿蜂鸟机器人获央视新闻专题报道。
 - *2024.01*: &nbsp;教学成果“以核心通识课为牵引、前沿项目实践为主线的本科人才培养模式探索”获北京航空航天大学教学成果特等奖（排名 2/6）。
 - *2023.09*: &nbsp;团队成果“扑翼微型飞行器的仿生机理与设计方法”获中国航空学会科学技术奖（自然科学奖）一等奖（排名 2/5）。
@@ -56,7 +56,7 @@ redirect_from:
 5. Gu Mancang, Wu Jianghao, **Zhang Yanlai**\*. [Wing rapid responses and aerodynamics of fruit flies during headwind gust perturbations](https://doi.org/10.1088/1748-3190/ab97fc). *Bioinspiration & Biomimetics* **2020**, 15(5): 056001. 通讯作者。
    - 测量果蝇逆风突风扰动下的翅膀快速响应并分析其气动特性。
 
-更多论文请见 [Google Scholar](https://scholar.google.com/citations?user=c0veCRgAAAAJ)。
+更多论文请见 [Google Scholar](https://scholar.google.com)。
 
 # 🎖 荣誉与奖励
 - *2025.12* &nbsp;教育部科学研究优秀成果奖（工程技术研究成果奖）**一等奖**，“微型扑翼飞行器的仿生设计技术及应用”（排名 2/6）
