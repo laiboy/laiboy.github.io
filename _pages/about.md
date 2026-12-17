@@ -57,6 +57,33 @@ redirect_from:
   </div>
 </section>
 
+<span class="section-anchor" id="recruitment"></span>
+<section class="recruit-card">
+  <div class="recruit-card__header">
+    <div class="recruit-card__title-group">
+      <span class="recruit-badge">2027 仍有名额</span>
+      <h2 class="recruit-card__title">2027 年硕士 / 博士研究生招生</h2>
+    </div>
+    <a class="recruit-cta" href="mailto:zhangyanlai@buaa.edu.cn?subject=2027%E7%A1%95%2F%E5%8D%9A%E7%94%B3%E8%AF%B7-"><i class="fas fa-envelope" aria-hidden="true"></i> 发送申请邮件</a>
+  </div>
+  <p class="recruit-card__lead">
+    北京航空航天大学交通科学与工程学院<strong>张艳来教授</strong>课题组（“生物飞行与仿生飞行器”团队）<strong>2027 年仍招收硕士生、博士生</strong>，诚挚欢迎对仿生飞行器与前沿交叉研究感兴趣的优秀同学加入！
+  </p>
+  <div class="recruit-tags">
+    <span class="recruit-tags__label">欢迎背景</span>
+    <span class="recruit-tag">力学</span>
+    <span class="recruit-tag">控制</span>
+    <span class="recruit-tag">飞行器设计</span>
+    <span class="recruit-tag">人工智能</span>
+    <span class="recruit-tag">机械电子及相关专业</span>
+  </div>
+  <ul class="recruit-list">
+    <li><strong>研究方向</strong>：仿生扑翼微型飞行器总体与气动设计、非定常扑翼空气动力学、飞行稳定性与智能控制、昆虫飞行力学机理。</li>
+    <li><strong>课题组特色</strong>：科研经费充足，长期开展从基础流体力学机理（<em>JFM</em> / <em>POF</em> / <em>PRE</em> / <em>CJA</em>）到仿蜂鸟可悬停扑翼飞行器工程样机研制的贯通式研究；获教育部一等奖、中国航空学会自然科学一等奖等省部级奖励，学生科创与学术培养成果丰硕。</li>
+    <li><strong>申请方式</strong>：请将个人简历、成绩单及代表性成果/项目经历发送至 <a href="mailto:zhangyanlai@buaa.edu.cn"><strong>zhangyanlai@buaa.edu.cn</strong></a>，邮件标题请注明「<code>2027硕/博申请-姓名-毕业院校-专业</code>」。</li>
+  </ul>
+</section>
+
 <span class="section-anchor" id="news"></span>
 <section class="section-card">
   <h2 class="section-heading">新闻动态 <span class="section-heading__en">NEWS &amp; HIGHLIGHTS</span></h2>

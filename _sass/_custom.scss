@@ -1164,6 +1164,160 @@ body {
 }
 
 /* ==========================================================================
+   Recruitment Banner Card
+   ========================================================================== */
+
+.recruit-card {
+  background: linear-gradient(135deg, #fffdf7 0%, #ffffff 48%, #f3f8ff 100%);
+  border: 1px solid var(--gold-border);
+  border-left: 4px solid var(--brand-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 1.55rem 1.85rem;
+  margin-bottom: 1.65rem;
+
+  @media (max-width: 640px) {
+    padding: 1.25rem 1.15rem;
+    border-radius: var(--radius-md);
+  }
+}
+
+.recruit-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.recruit-card__title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.recruit-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.68rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #d97706, #b45309);
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+
+.recruit-card__title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 1.2rem !important;
+  font-weight: 700;
+  color: var(--brand-primary);
+  line-height: 1.35;
+
+  &:before {
+    display: none !important;
+  }
+}
+
+.recruit-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  background: var(--brand-primary);
+  color: #ffffff !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  box-shadow: 0 3px 10px rgba(15, 61, 122, 0.18);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    background: var(--brand-accent);
+    color: #ffffff !important;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(15, 61, 122, 0.24);
+  }
+}
+
+.recruit-card__lead {
+  margin: 0 0 0.85rem !important;
+  font-size: 0.94rem !important;
+  color: var(--text-main);
+  line-height: 1.75;
+}
+
+.recruit-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.9rem;
+
+  .recruit-tags__label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--gold-text);
+    margin-right: 0.15rem;
+  }
+
+  .recruit-tag {
+    display: inline-block;
+    padding: 0.16rem 0.62rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--brand-primary);
+    background: var(--bg-tint);
+    border: 1px solid rgba(29, 99, 184, 0.2);
+    border-radius: 6px;
+  }
+}
+
+.recruit-list {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  li {
+    position: relative;
+    padding: 0.35rem 0 0.35rem 1.1rem;
+    font-size: 0.91rem !important;
+    line-height: 1.7;
+    color: var(--text-secondary);
+
+    &:before {
+      content: "";
+      position: absolute;
+      left: 0.1rem;
+      top: 0.88rem;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #d97706;
+    }
+
+    strong {
+      color: var(--text-main);
+    }
+
+    code {
+      font-size: 0.84rem;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      color: var(--brand-primary);
+    }
+  }
+}
+
+/* ==========================================================================
    Lightbox Modal for Photos
    ========================================================================== */
 

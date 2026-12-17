@@ -3,6 +3,9 @@ main:
   - title: "个人简介"
     url: "#about-me"
 
+  - title: "招生信息"
+    url: "#recruitment"
+
   - title: "新闻动态"
     url: "#news"
 
