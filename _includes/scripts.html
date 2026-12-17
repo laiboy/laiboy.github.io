@@ -1,4 +1,70 @@
 <script src="assets/js/main.min.js"></script>
 
+<script>
+(function () {
+  // Open external links in new tab while keeping internal anchors in same tab
+  document.querySelectorAll('a[href^="http"]').forEach(function (link) {
+    if (link.hostname && link.hostname !== window.location.hostname) {
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+    }
+  });
+
+  // Back to top button
+  var backBtn = document.getElementById('back-to-top');
+  if (backBtn) {
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 360) {
+        backBtn.classList.add('is-visible');
+      } else {
+        backBtn.classList.remove('is-visible');
+      }
+    }, { passive: true });
+    backBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // Lightbox for news photo gallery
+  var modal = document.getElementById('lightbox-modal');
+  var modalImg = document.getElementById('lightbox-img');
+  var modalCaption = document.getElementById('lightbox-caption');
+  var modalClose = document.getElementById('lightbox-close');
+
+  function closeLightbox() {
+    if (modal) {
+      modal.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+  }
+
+  if (modal && modalImg && modalCaption) {
+    document.querySelectorAll('.photo-card').forEach(function (card) {
+      card.addEventListener('click', function () {
+        var img = card.querySelector('img');
+        var cap = card.querySelector('figcaption');
+        if (!img) return;
+        modalImg.src = img.getAttribute('data-full') || img.src;
+        modalImg.alt = img.alt || '';
+        modalCaption.textContent = cap ? cap.textContent : '';
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    if (modalClose) {
+      modalClose.addEventListener('click', closeLightbox);
+    }
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+        closeLightbox();
+      }
+    });
+  }
+})();
+</script>
+
 {% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}

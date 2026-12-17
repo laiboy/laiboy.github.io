@@ -1,22 +1,22 @@
-# main links links
+# main navigation links
 main:
-  - title: "About Me"
-    url: "/#about-me"
+  - title: "个人简介"
+    url: "#about-me"
 
-  - title: "News"
-    url: "/#-news"
+  - title: "新闻动态"
+    url: "#news"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "代表性论文"
+    url: "#publications"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+  - title: "荣誉奖励"
+    url: "#honors"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "教育与经历"
+    url: "#experience"
 
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
+  - title: "学术报告"
+    url: "#talks"
 
-  - title: "Internships"
-    url: "/#-internships"
+  - title: "教学与科普"
+    url: "#teaching"

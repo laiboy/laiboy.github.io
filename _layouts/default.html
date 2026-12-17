@@ -3,7 +3,7 @@ layout: compress
 ---
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="zh-CN" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -16,7 +16,7 @@ layout: compress
 
     <div id="main" role="main">
       {% include sidebar.html %}
-    
+
       <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
         {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
         <div class="page__inner-wrap">
@@ -25,6 +25,22 @@ layout: compress
           </section>
         </div>
       </article>
+    </div>
+
+    <footer class="site-footer">
+      <div>&copy; {{ site.time | date: "%Y" }} 张艳来 (Yanlai Zhang) · 北京航空航天大学交通科学与工程学院</div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部">
+      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="图片预览">
+      <button id="lightbox-close" class="lightbox-modal__close" type="button" aria-label="关闭预览">&times;</button>
+      <div class="lightbox-modal__inner">
+        <img id="lightbox-img" class="lightbox-modal__img" src="" alt="">
+        <div id="lightbox-caption" class="lightbox-modal__caption"></div>
+      </div>
     </div>
 
     {% include scripts.html %}
