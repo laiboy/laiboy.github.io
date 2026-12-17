@@ -119,8 +119,8 @@ redirect_from:
       <span class="news-text">🎉 指导学生获第十一届“创客中国”智能仿生机器人中小企业创新创业大赛<strong>一等奖</strong>。</span>
     </li>
     <li>
-      <span class="news-date">2026.06</span>
-      <span class="news-text">🎉 晋升<strong>教授</strong>（教研系列），继续担任博士生导师。</span>
+      <span class="news-date">2026.08</span>
+      <span class="news-text">🎉 晋升<strong>教授</strong>（教研系列）。</span>
     </li>
     <li>
       <span class="news-date">2025.12</span>
@@ -193,6 +193,10 @@ redirect_from:
     <li>
       <span class="news-date">2023.09</span>
       <span class="news-text">🏆 团队成果“扑翼微型飞行器的仿生机理与设计方法”获<strong>中国航空学会科学技术奖（自然科学奖）一等奖</strong>（排名 2/5）。</span>
+    </li>
+    <li>
+      <span class="news-date">2023</span>
+      <span class="news-text">🎉 晋升<strong>博士生导师</strong>。</span>
     </li>
   </ul>
 </section>
@@ -354,7 +358,7 @@ redirect_from:
         <li>
           <span class="tl-time">2016.08 – 2026.07</span>
           <div class="tl-org">北京航空航天大学交通科学与工程学院</div>
-          <div class="tl-detail">副教授</div>
+          <div class="tl-detail">副教授（2023 年起任博士生导师）</div>
         </li>
         <li>
           <span class="tl-time">2014.04 – 2015.04</span>
