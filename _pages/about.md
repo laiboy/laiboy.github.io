@@ -124,11 +124,47 @@ redirect_from:
     </li>
     <li>
       <span class="news-date">2025.12</span>
-      <span class="news-text">受邀在第八届“中国航空科学技术大会”仿生飞行技术论坛作邀请报告。</span>
+      <div class="news-text">
+        受邀在<strong>2025（第八届）中国航空科学技术大会</strong>仿生飞行技术论坛（广东·广州，12 月 7–11 日）作题为《可悬停扑翼微型飞行器设计与实现》的邀请报告。
+        <div class="news-mini-gallery">
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/castc2025/talk.jpg" alt="2025第八届中国航空科学技术大会邀请报告现场" loading="lazy"></div>
+            <figcaption>第八届中国航空科学技术大会 · 仿生飞行技术论坛邀请报告现场</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/castc2025/cover.jpg" alt="2025第八届中国航空科学技术大会报告首页" loading="lazy"></div>
+            <figcaption>第八届中国航空科学技术大会 · 《可悬停扑翼微型飞行器设计与实现》报告首页</figcaption>
+          </figure>
+        </div>
+      </div>
     </li>
     <li>
       <span class="news-date">2025.11</span>
-      <span class="news-text">受邀在中国微米纳米技术学会第二十七届学术年会暨第十六届国际会议作邀请报告。</span>
+      <div class="news-text">
+        受邀在<strong>中国微米纳米技术学会第二十七届学术年会暨第十六届国际会议（CSMNT 2025）</strong>分会场九“特种微纳器件与智能微系统”（湖南·长沙，11 月 21–24 日）作题为《可悬停扑翼微型飞行器设计与实现》的邀请报告。
+        <div class="news-mini-gallery">
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/talk-title.jpg" alt="CSMNT 2025 邀请报告开场" loading="lazy"></div>
+            <figcaption>CSMNT 2025 · 分会场九邀请报告开场</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/talk-slide.jpg" alt="CSMNT 2025 邀请报告现场" loading="lazy"></div>
+            <figcaption>CSMNT 2025 · 邀请报告现场讲解</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/venue.jpg" alt="中国微米纳米技术学会成立20周年展区留影" loading="lazy"></div>
+            <figcaption>中国微米纳米技术学会成立 20 周年展区留影</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/poster.jpg" alt="CSMNT 2025 分会场九特邀报告展板" loading="lazy"></div>
+            <figcaption>CSMNT 2025 · 分会场九特邀报告展板</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/manual.jpg" alt="CSMNT 2025 会议手册封面" loading="lazy"></div>
+            <figcaption>CSMNT 2025 会议手册封面</figcaption>
+          </figure>
+        </div>
+      </div>
     </li>
     <li>
       <span class="news-date">2025.09</span>
@@ -365,14 +401,48 @@ redirect_from:
     <div class="talk-item">
       <span class="talk-date">2025.12</span>
       <div class="talk-content">
-        第八届“中国航空科学技术大会”仿生飞行技术论坛，广州<span class="talk-badge">邀请报告</span>
+        <strong>2025（第八届）中国航空科学技术大会</strong> · 仿生飞行技术论坛，广东·广州（12 月 7–11 日）<span class="talk-badge">邀请报告</span><br>
+        报告题目：《可悬停扑翼微型飞行器设计与实现》
+        <div class="talk-gallery">
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/castc2025/talk.jpg" alt="第八届中国航空科学技术大会邀请报告现场" loading="lazy"></div>
+            <figcaption>邀请报告现场</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/castc2025/cover.jpg" alt="第八届中国航空科学技术大会报告首页" loading="lazy"></div>
+            <figcaption>大会报告首页</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
 
     <div class="talk-item">
       <span class="talk-date">2025.11</span>
       <div class="talk-content">
-        中国微米纳米技术学会第二十七届学术年会暨第十六届国际会议，长沙<span class="talk-badge">邀请报告</span>
+        <strong>中国微米纳米技术学会第二十七届学术年会暨第十六届国际会议（CSMNT 2025）</strong> · 分会场九“特种微纳器件与智能微系统”，湖南·长沙（11 月 21–24 日）<span class="talk-badge">邀请报告</span><br>
+        报告题目：《可悬停扑翼微型飞行器设计与实现》
+        <div class="talk-gallery">
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/talk-title.jpg" alt="CSMNT 2025 邀请报告开场" loading="lazy"></div>
+            <figcaption>邀请报告开场</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/talk-slide.jpg" alt="CSMNT 2025 邀请报告现场" loading="lazy"></div>
+            <figcaption>报告现场讲解</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/venue.jpg" alt="中国微米纳米技术学会成立20周年展区留影" loading="lazy"></div>
+            <figcaption>20 周年展区留影</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/poster.jpg" alt="CSMNT 2025 分会场九特邀报告展板" loading="lazy"></div>
+            <figcaption>分会场九展板</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <div class="photo-card__thumb"><img src="images/news/csmnt2025/manual.jpg" alt="CSMNT 2025 会议手册封面" loading="lazy"></div>
+            <figcaption>会议手册封面</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
 

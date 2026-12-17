@@ -1131,6 +1131,38 @@ body {
   }
 }
 
+.news-mini-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+
+  .photo-card {
+    width: 112px;
+    border-radius: 6px;
+
+    .photo-card__thumb {
+      aspect-ratio: 4 / 3;
+    }
+
+    figcaption {
+      display: none;
+    }
+  }
+}
+
+.talk-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+
+  .photo-card figcaption {
+    padding: 0.35rem 0.45rem;
+    font-size: 0.75rem;
+  }
+}
+
 /* ==========================================================================
    Lightbox Modal for Photos
    ========================================================================== */
